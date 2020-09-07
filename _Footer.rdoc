@@ -1,2 +1,2 @@
-XSS[JaVaScriPt:alert(1)] <-- click to test
+XSS[https://github.com/mohamedmohamedadham/-a-uploads-11111111111111111111111111111111-..-..-..-..-..-..-..-..-..-..-..-..-..-..-etc-passwd-/wiki/_Footer/_edit] <-- click to test
 
